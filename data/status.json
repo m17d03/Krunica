@@ -1,7 +1,6 @@
 {
- "run": "2026-12-21T10:40:12.870Z",
+ "run": "2026-12-22T10:18:18.331Z",
  "days": {
-  "2026-12-20": "ok (postoji)",
   "2026-12-21": "ok (postoji)",
   "2026-12-22": "ok (postoji)",
   "2026-12-23": "ok (postoji)",
@@ -14,15 +13,12 @@
   "2026-12-30": "ok (postoji)",
   "2026-12-31": "ok (postoji)",
   "2027-01-01": "ok (postoji)",
-  "2027-01-02": "greška: HILP: nije pronađen redak s datumom",
-  "2027-01-03": "greška: HILP: nije pronađen redak s datumom",
-  "2027-01-04": "greška: HILP: nije pronađen redak s datumom"
+  "2027-01-02": "ok · 3 čitanja",
+  "2027-01-03": "ok · 4 čitanja",
+  "2027-01-04": "ok · 3 čitanja",
+  "2027-01-05": "ok · 3 čitanja"
  },
  "book": [],
- "prayers": 0,
- "errors": [
-  "2027-01-02: HILP: nije pronađen redak s datumom",
-  "2027-01-03: HILP: nije pronađen redak s datumom",
-  "2027-01-04: HILP: nije pronađen redak s datumom"
- ]
+ "prayers": 20,
+ "errors": []
 }
